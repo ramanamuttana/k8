@@ -1,4 +1,4 @@
-# AWS EKS Setup Guide
+# AWS (Elastic Kubernetes Service)EKS Setup Guide
 
 ## Reference Documentation
 Always refer to the official AWS documentation for the latest updates and detailed steps:
